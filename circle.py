@@ -14,19 +14,19 @@ def perimeter_of_circle(r):
 
 class CircleTestCase(unittest.TestCase):
     def test_area_zero(self):
-        self.assertEqual(area(0), 0)
+        self.assertEqual(area_of_circle(0), 0)
 
     def test_area_integer(self):
-        self.assertAlmostEqual(area(3), 28.274333882308138, places=12)
+        self.assertAlmostEqual(area_of_circle(3), 28.274333882308138, places=12)
 
     def test_area_fraction(self):
-        self.assertAlmostEqual(area(0.5), 0.7853981633974483, places=12)
+        self.assertAlmostEqual(area_of_circle(0.5), 0.7853981633974483, places=12)
 
     def test_perimeter_zero(self):
-        self.assertEqual(perimeter(0), 0)
+        self.assertEqual(perimeter_of_circle(0), 0)
 
     def test_perimeter_integer(self):
-        self.assertAlmostEqual(perimeter(3), 18.84955592153876, places=12)
+        self.assertAlmostEqual(perimeter_of_circle(3), 18.84955592153876, places=12)
 
     def test_perimeter_fraction(self):
-        self.assertAlmostEqual(perimeter(0.5), 3.141592653589793, places=12)
+        self.assertAlmostEqual(perimeter_of_circle(0.5), 3.141592653589793, places=12)
