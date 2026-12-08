@@ -1,12 +1,12 @@
 import unittest
 
 
-def area(a):
+def area_of_square(a):
     '''Принимает число a и возвращает площадь квадрата со сторонами a на a'''
     return a * a
 
 
-def perimeter(a):
+def perimeter_of_square(a):
     '''Принимает число a и возвращает периметр квадрата со сторонами a на a'''
     return 4 * a
 

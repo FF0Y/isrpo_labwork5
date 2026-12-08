@@ -2,12 +2,12 @@ import math
 import unittest
 
 
-def area(r):
+def area_of_circle(r):
     '''Принимает число r и возвращает площадь круга с радиусом r'''
     return math.pi * r * r
 
 
-def perimeter(r):
+def perimeter_of_circle(r):
     '''Принимает число r и возвращает периметр круга с радиусом r'''
     return 2 * math.pi * r
 
